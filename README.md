@@ -1,16 +1,38 @@
-## Hi there 👋
+### Hi, I'm Luisina Rodriguez! 👋
 
-<!--
-**luisinarodriguez2002-wq/luisinarodriguez2002-wq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Food Technology Engineer | Quality & Operations | Data Analytics | AI Automation
 
-Here are some ideas to get you started:
+I'm a Food Technology Engineer from Argentina passionate about connecting **industrial processes, data analytics, and technology** to drive process improvement and smarter decision-making.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My professional background combines experience in **laboratory research, quality assurance, manufacturing operations, and regulatory documentation**. Through my work in the food industry and research environments, I've developed a strong understanding of process control, data accuracy, traceability, and continuous improvement.
+
+I'm currently expanding my skills in **SQL, Power BI, and workflow automation**, exploring how data and AI-powered tools can help organizations optimize operations and make better-informed decisions.
+
+---
+
+### 🧩 Areas of Interest
+
+- Food Quality & Food Safety
+- Quality Management Systems
+- Manufacturing & Process Improvement
+- Supply Chain & Operations Analytics
+- Data Analytics & Business Intelligence
+- AI & Workflow Automation
+
+### 🛠️ Tools & Technologies
+
+- **Data Analytics:** SQL, Power BI, Excel, Power Query
+- **Automation & AI:** n8n, ChatGPT, Claude
+- **Business & Operations:** ERP Systems, Process Documentation, Traceability
+- **Quality & Food Safety:** GMP, HACCP, Regulatory Documentation
+
+### 📂 Featured Projects
+
+- **RetailPro:** SQL practice and business-oriented data analysis.
+- **RetailChain:** SQL queries and data exploration applied to retail scenarios.
+- **Power BI Projects:** Data transformation, modeling, and interactive dashboards.
+- **SQL Practice:** Practical exercises focused on querying, data manipulation, and analysis.
+
+### 🎯 Currently Learning
+
+- Advanced
