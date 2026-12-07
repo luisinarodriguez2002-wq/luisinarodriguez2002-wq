@@ -35,4 +35,12 @@ I'm currently expanding my skills in **SQL, Power BI, and workflow automation**,
 
 ### 🎯 Currently Learning
 
-- Advanced
+- Advanced SQL and database management
+- Power BI, DAX, and data modeling
+- Workflow automation with n8n
+- AI applications for business and industrial processes
+  
+### 📫 Let's Connect!
+- LinkedIn
+
+Food Technology + Data Analytics + Automation = Smarter Processes & Better Decisions.
